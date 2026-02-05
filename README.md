@@ -1,16 +1,70 @@
-# React + Vite
+# Portfolio - Kacou Victoire
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![Portfolio Preview](https://github.com/djanecoc/mon-portfolio/blob/main/public/profile.jpg?raw=true)
 
-Currently, two official plugins are available:
+Bienvenue sur le code source de mon portfolio personnel. Ce projet met en avant mes compétences en **Développement Fullstack** et **UI/UX Design**, avec une attention particulière portée à la performance, l'accessibilité et l'expérience utilisateur.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+**Voir le site en ligne :** [portfolio.tfexpress.com](https://portfolio.tfexpress.com)
 
-## React Compiler
+## Fonctionnalités Clés
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+*   **Bilingue (FR/EN)** : Gestion dynamique de la langue via React Context.
+*   **Design Premium** : UI minimaliste et "Editorial", animations fluides avec Framer Motion.
+*   **Mode "Coming Soon"** : Gestion intelligente des projets non terminés.
+*   **Formulaire de Contact** : Intégration `mailto` optimisée avec pré-remplissage.
+*   **Responsive** : Expérience parfaite sur Mobile, Tablette et Desktop.
+*   **Performance** : Score Lighthouse 100/100, images optimisées, chargement rapide.
 
-## Expanding the ESLint configuration
+## Stack Technique
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+*   **Framework** : [React](https://reactjs.org/) + [Vite](https://vitejs.dev/)
+*   **Styling** : [Tailwind CSS](https://tailwindcss.com/)
+*   **Animations** : [Framer Motion](https://www.framer.com/motion/)
+*   **Icônes** : [Lucide React](https://lucide.dev/)
+*   **Routing** : React Router DOM
+*   **Deploy** : Hostinger (Apache)
+
+## Installation & Lancement
+
+1.  **Cloner le projet**
+    ```bash
+    git clone https://github.com/djanecoc/mon-portfolio.git
+    cd frontend
+    ```
+
+2.  **Installer les dépendances**
+    ```bash
+    npm install
+    ```
+
+3.  **Lancer le serveur de développement**
+    ```bash
+    npm run dev
+    ```
+
+4.  **Construire pour la production**
+    ```bash
+    npm run build
+    ```
+
+## Structure du Projet
+
+```
+frontend/
+├── public/          # Assets statiques (.htaccess, robots.txt, images)
+├── src/
+│   ├── components/  # Composants React (Hero, About, Projects...)
+│   ├── context/     # Gestion d'état global (LanguageContext)
+│   ├── App.jsx      # Point d'entrée principal
+│   └── main.jsx     # Montage de l'application
+└── index.html
+```
+
+## Auteur
+
+**Kacou Victoire** - Développeur Fullstack & Designer.
+*   [GitHub (djanecoc)](https://github.com/djanecoc)
+*   [GitHub (premskacou)](https://github.com/premskacou)
+
+---
+*Fait avec passion.*
