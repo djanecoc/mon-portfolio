@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Sora:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: 'Sora', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-serif: 'Fraunces', serif;
+}
+
+@layer base {
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  html,
+  body,
+  #root {
+    @apply min-h-screen bg-base text-ink overflow-x-hidden;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-image:
+      radial-gradient(1200px 600px at -10% -10%, rgba(228, 87, 46, 0.08), transparent 60%),
+      radial-gradient(900px 500px at 110% 10%, rgba(31, 122, 140, 0.08), transparent 55%),
+      radial-gradient(700px 500px at 50% 120%, rgba(242, 193, 78, 0.05), transparent 60%);
+    background-attachment: fixed;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-serif);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+
+  a {
+    @apply text-ink hover:text-accent transition-colors duration-300;
+  }
+
+  /* Custom Scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #cbbfb2;
+    border-radius: 9999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #5e5a54;
+  }
+}
+
+/* Typography utilities */
+.heading-xl {
+  font-size: clamp(3.5rem, 8vw, 6.5rem);
+  line-height: 0.95;
+  letter-spacing: -0.04em;
+  font-weight: 800;
+}
+
+.heading-lg {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+}
+
+.heading-md {
+  font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+  letter-spacing: -0.02em;
+}
+
+.eyebrow {
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #5e5a54;
+}
+
+/* Glassmorphism */
+.glass {
+  @apply bg-surface/50 backdrop-blur-lg border border-white/20 shadow-sm;
+}
+
+/* Button styles */
+.btn-primary {
+  @apply bg-ink text-white px-8 py-4 rounded-full font-semibold border border-ink hover:bg-transparent hover:text-ink transition-all duration-300 shadow-[0_4px_20px_-5px_#1110144d];
+}
+
+.btn-secondary {
+  @apply border border-line px-8 py-4 rounded-full font-semibold text-ink bg-transparent hover:border-ink hover:bg-ink/5 transition-all duration-300;
+}
+
+/* Section utilities */
+.section-padding {
+  @apply py-24 px-4 md:px-8;
+}
+
+.card {
+  @apply bg-surface border border-line p-8 transition-all duration-500 hover:shadow-xl hover:-translate-y-1;
+}
+
+.chip {
+  @apply bg-white/60 border border-line px-4 py-2 rounded-full text-sm font-medium backdrop-blur-sm;
+}
